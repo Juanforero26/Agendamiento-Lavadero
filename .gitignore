@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Database (ya no se usa, ahora se usa Google Calendar)
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Google Calendar Credentials
+config/
+service-account*.json
+*-service-account.json
+*.json
+!package.json
+!package-lock.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Google Cloud
+.gcloudignore
+
